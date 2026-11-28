@@ -9,7 +9,7 @@ bun install --frozen-lockfile
 bun run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000). Use `bun run build` for a production build and `bunx eslint app/page.js app/layout.js` to lint the marketplace code. The repository-wide lint currently reports a pre-existing React purity error in `components/ui/sidebar.jsx`.
+Open [http://localhost:3000](http://localhost:3000). Run `bun run lint`, `bun run test`, and `bun run build` to check the application. The fictional demo sends a `noindex` directive; this does not make a deployed site private.
 
 The preview supports search, category and price filters, sorting, a session-only shortlist, and listing details. Refreshing the page clears the shortlist.
 

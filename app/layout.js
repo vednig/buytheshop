@@ -12,8 +12,12 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
-  title: "BuyTheShop | Discover digital businesses",
-  description: "Explore a more considered way to discover and evaluate digital businesses."
+  title: "BuyTheShop | Digital business marketplace demo",
+  description: "Explore a demo marketplace with fictional digital businesses and illustrative acquisition metrics.",
+  robots: {
+    index: false,
+    follow: true,
+  },
 };
 
 export default function RootLayout({ children }) {
